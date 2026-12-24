@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KrownPay</title>
+  <meta name="description" content="Privacy Policy for KrownPay detailing how account, operational, AI Co-Pilot, and billing information is collected and protected." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #13141a;
+      --surface-elevated: #1a1c24;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(212, 175, 55, 0.28);
+      --text: #eef0f4;
+      --text-muted: #a4abb8;
+      --text-dim: #7b8292;
+      --crimson: #c82333;
+      --crimson-soft: rgba(200, 35, 51, 0.14);
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.12);
+      --radius: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(200, 35, 51, 0.14), transparent 70%),
+        radial-gradient(700px 360px at 85% 0%, rgba(212, 175, 55, 0.07), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #f0cf65;
+      text-decoration: none;
+      transition: color 0.15s ease, opacity 0.15s ease;
+    }
+
+    a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 11, 15, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      font-size: 0.95rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      background: #0f1015;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .back-btn:hover {
+      text-decoration: none;
+      border-color: var(--border-strong);
+      background: var(--surface-elevated);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .doc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .doc-nav a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+    }
+
+    .doc-nav a:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.2);
+      text-decoration: none;
+    }
+
+    .doc-nav a.active {
+      color: #ffffff;
+      background: var(--crimson);
+      border-color: var(--crimson);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 34px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.88rem;
+      color: var(--text-dim);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lead {
+      font-size: 1rem;
+      color: #d7dce6;
+      margin: 0 0 28px;
+    }
+
+    section {
+      margin-top: 28px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    h2 .num {
+      color: var(--gold);
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+      min-width: 1.4em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .callout {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-radius: 10px;
+      background: var(--crimson-soft);
+      border: 1px solid rgba(200, 35, 51, 0.35);
+      color: #f4d6d9;
+      font-size: 0.92rem;
+    }
+
+    .callout strong {
+      color: #ffffff;
+    }
+
+    .footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px 44px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--text-dim);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 14px 48px;
+      }
+      .card {
+        padding: 24px 18px;
+      }
+      .topbar-inner {
+        padding: 12px 14px;
+      }
+      .brand span {
+        font-size: 0.88rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+      .topbar, .doc-nav, .footer {
+        display: none;
+      }
+      .card {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        background: #ffffff;
+      }
+      h1, h2, li strong, .callout strong {
+        color: #111111;
+      }
+      p, ul, .lead, .meta, .callout {
+        color: #222222;
+      }
+      .eyebrow {
+        color: #333333;
+        background: none;
+        border-color: #cccccc;
+      }
+      .callout {
+        background: #f5f5f5;
+        border-color: #cccccc;
+      }
+      a {
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="KrownPay logo" />
+        <span>KROWNPAY</span>
+      </a>
+      <a class="back-btn" href="/">&larr; Back to KrownPay</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="doc-nav" aria-label="Legal documents">
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/privacy.html" class="active" aria-current="page">Privacy Policy</a>
+      <a href="/refunds.html">Refund Policy</a>
+    </nav>
+
+    <article class="card">
+      <span class="eyebrow">Privacy</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 24, 2026 &middot; KrownPay (<a href="https://krownpay.vercel.app">krownpay.vercel.app</a>)</p>
+      <p class="lead">KrownPay (<a href="https://krownpay.vercel.app">https://krownpay.vercel.app</a>) respects your privacy. This Privacy Policy explains what information we collect, how we use it, and the choices you have when using our service.</p>
+
+      <section>
+        <h2><span class="num">1.</span> Information We Collect</h2>
+        <ul>
+          <li><strong>Account Information:</strong> Your email address, authentication details, and business profile settings (such as business name, entity type, and state).</li>
+          <li><strong>Operational Records:</strong> Contractor names, W-9 tracking statuses, 1099 payment logs, owner draws, and notes you choose to enter.</li>
+          <li><strong>AI Co-Pilot Prompts:</strong> Messages you submit inside the AI Co-Pilot feature to draft entries or ask workflow questions. Please do not submit unnecessary sensitive personal identifiers (such as full Social Security numbers, bank account numbers, or passwords) into AI Co-Pilot chat prompts.</li>
+          <li><strong>Billing Information:</strong> Subscription status, plan tier, and Stripe customer/subscription identifiers. Full payment card numbers are collected and stored directly by Stripe&mdash;KrownPay does not store your card details.</li>
+          <li><strong>Technical Data:</strong> Basic server logs, browser metadata, and session storage needed to keep you signed in and protect the application.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">2.</span> How We Use Information</h2>
+        <p>We use your information to authenticate your account, display and export your records, generate AI Co-Pilot drafts, process subscriptions and billing alerts, prevent fraud or abuse, maintain uptime, and respond to support requests.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">3.</span> Third-Party Service Providers</h2>
+        <p>We do not sell your personal information. We share data only with the service providers required to operate KrownPay:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Database storage and user authentication.</li>
+          <li><strong>Vercel:</strong> Application hosting, serverless functions, and operational logs.</li>
+          <li><strong>Stripe:</strong> Payment processing, invoicing, webhooks, and customer billing portal.</li>
+          <li><strong>Google Gemini API:</strong> Processing prompts sent through the AI Co-Pilot feature.</li>
+        </ul>
+        <p>We may also disclose information if required by law, subpoena, or legal process, or to protect the safety and rights of KrownPay and its users.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">4.</span> Data Security and Retention</h2>
+        <p>We use HTTPS encryption, role-based access controls, and row-level database security policies to restrict access to your records. We retain your account data for as long as your account remains active or as needed to comply with legal and accounting obligations.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">5.</span> Cookies and Local Storage</h2>
+        <p>KrownPay uses essential browser storage and cookies strictly for authentication sessions, security, and app functionality. We do not use third-party advertising trackers.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6.</span> Your Choices and Deletion Requests</h2>
+        <p>You can edit or export your records (CSV export is included with Founder Pro) inside the app at any time. To request correction or permanent deletion of your account and stored data, email <a href="mailto:crown@kottonique.beauty">crown@kottonique.beauty</a> from the email address associated with your account.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">7.</span> Children&rsquo;s Privacy</h2>
+        <p>KrownPay is intended for business users aged 18 and older and does not knowingly collect personal information from children under 13.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8.</span> Changes to This Policy</h2>
+        <p>We may update this Privacy Policy as KrownPay evolves. Updates will be posted at <a href="https://krownpay.vercel.app/privacy.html">krownpay.vercel.app/privacy.html</a> with a new Effective Date.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9.</span> Contact</h2>
+        <p>For privacy questions or data requests, email <a href="mailto:crown@kottonique.beauty">crown@kottonique.beauty</a>.</p>
+      </section>
+      <div class="callout"><strong>AI Co-Pilot Reminder:</strong> Please avoid entering full Social Security numbers, bank account numbers, or passwords into AI Co-Pilot prompts.</div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 KrownPay &middot; Operated by Ashli Gonzales</div>
+    <div class="footer-links">
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/refunds.html">Refunds</a>
+      <a href="mailto:crown@kottonique.beauty">crown@kottonique.beauty</a>
+    </div>
+  </footer>
+</body>
+</html>
