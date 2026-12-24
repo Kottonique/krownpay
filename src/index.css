@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-onyx: #0a0a0c;
+  --color-onyx-card: #121216;
+  --color-onyx-elevated: #1a1a20;
+  --color-crimson: #8b001f;
+  --color-crimson-bright: #a80026;
+  --color-champagne: #dfc59b;
+  --color-platinum: #e8eaed;
+  --color-platinum-muted: #9ca3af;
+
+  --font-display: "Cinzel", Georgia, serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0a0a0c;
+    color: #e8eaed;
+  }
+
+  body {
+    background-color: #0a0a0c;
+    color: #e8eaed;
+    min-height: 100vh;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .print-card {
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+  }
+}
