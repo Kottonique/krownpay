@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — KrownPay</title>
+  <meta name="description" content="Customer support, billing assistance, and frequently asked questions for KrownPay." />
+  <meta name="theme-color" content="#0b0b0f" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #13141a;
+      --surface-elevated: #1a1c24;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(212, 175, 55, 0.28);
+      --text: #eef0f4;
+      --text-muted: #a4abb8;
+      --text-dim: #7b8292;
+      --crimson: #c82333;
+      --crimson-soft: rgba(200, 35, 51, 0.14);
+      --gold: #d4af37;
+      --gold-soft: rgba(212, 175, 55, 0.12);
+      --radius: 14px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(200, 35, 51, 0.14), transparent 70%),
+        radial-gradient(700px 360px at 85% 0%, rgba(212, 175, 55, 0.07), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #f0cf65;
+      text-decoration: none;
+      transition: color 0.15s ease, opacity 0.15s ease;
+    }
+
+    a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(11, 11, 15, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      font-size: 0.95rem;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+      opacity: 0.92;
+    }
+
+    .brand img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      background: #0f1015;
+    }
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .back-btn:hover {
+      text-decoration: none;
+      border-color: var(--border-strong);
+      background: var(--surface-elevated);
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    .doc-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .doc-nav a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-decoration: none;
+    }
+
+    .doc-nav a:hover {
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.2);
+      text-decoration: none;
+    }
+
+    .doc-nav a.active {
+      color: #ffffff;
+      background: var(--crimson);
+      border-color: var(--crimson);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px 34px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid var(--border-strong);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #ffffff;
+    }
+
+    .meta {
+      margin: 0 0 24px;
+      font-size: 0.88rem;
+      color: var(--text-dim);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .lead {
+      font-size: 1rem;
+      color: #d7dce6;
+      margin: 0 0 24px;
+    }
+
+    .contact-box {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 22px;
+      margin: 0 0 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-bottom: 4px;
+    }
+
+    .contact-email {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      word-break: break-all;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+      border-color: var(--border-strong);
+      background: #232632;
+      color: #ffffff;
+    }
+
+    .btn-primary {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #d92d3e;
+      border-color: #d92d3e;
+    }
+
+    section {
+      margin-top: 28px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    h2 .num {
+      color: var(--gold);
+      font-size: 0.92rem;
+      font-variant-numeric: tabular-nums;
+      min-width: 1.4em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    .faq-item {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .faq-q {
+      font-weight: 700;
+      color: #ffffff;
+      font-size: 0.96rem;
+      margin: 0 0 6px;
+    }
+
+    .callout {
+      margin-top: 28px;
+      padding: 16px 18px;
+      border-radius: 10px;
+      background: var(--crimson-soft);
+      border: 1px solid rgba(200, 35, 51, 0.35);
+      color: #f4d6d9;
+      font-size: 0.92rem;
+    }
+
+    .callout strong {
+      color: #ffffff;
+    }
+
+    .footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px 44px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--text-dim);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a {
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 24px 14px 48px;
+      }
+      .card {
+        padding: 24px 18px;
+      }
+      .topbar-inner {
+        padding: 12px 14px;
+      }
+      .brand span {
+        font-size: 0.88rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+      .topbar, .doc-nav, .footer, .contact-actions {
+        display: none;
+      }
+      .card, .contact-box {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+        background: #ffffff;
+      }
+      h1, h2, .faq-q, .contact-email, li strong, .callout strong {
+        color: #111111;
+      }
+      p, ul, .lead, .meta, .callout {
+        color: #222222;
+      }
+      .eyebrow {
+        color: #333333;
+        background: none;
+        border-color: #cccccc;
+      }
+      .callout {
+        background: #f5f5f5;
+        border-color: #cccccc;
+      }
+      a {
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="KrownPay logo" />
+        <span>KROWNPAY</span>
+      </a>
+      <a class="back-btn" href="/">&larr; Back to KrownPay</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <nav class="doc-nav" aria-label="Support and legal documents">
+      <a href="/terms.html">Terms of Service</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/refunds.html">Refund Policy</a>
+      <a href="/support.html" class="active" aria-current="page">Support</a>
+    </nav>
+
+    <article class="card">
+      <span class="eyebrow">Support</span>
+      <h1>Customer Support</h1>
+      <p class="meta">KrownPay (<a href="https://krownpay.vercel.app">krownpay.vercel.app</a>) &middot; Billing, Account &amp; Technical Help</p>
+      <p class="lead">Need help with your KrownPay account, Founder Pro billing, or contractor records? Reach out directly below and include your account email so we can help you faster.</p>
+
+      <div class="contact-box">
+        <div>
+          <div class="contact-label">Support Email</div>
+          <div class="contact-email" id="support-email">crown@kottonique.beauty</div>
+        </div>
+        <div class="contact-actions">
+          <button type="button" class="btn" id="copy-btn">Copy Email</button>
+          <a class="btn btn-primary" href="mailto:crown@kottonique.beauty?subject=KrownPay%20Support%20Request">Open Email App</a>
+        </div>
+      </div>
+
+      <section>
+        <h2><span class="num">1.</span> What to Include in Your Message</h2>
+        <ul>
+          <li><strong>Account email:</strong> The email address you use to sign in to KrownPay.</li>
+          <li><strong>Topic:</strong> Account access, billing/subscription, CSV export, bug report, or data deletion request.</li>
+          <li><strong>Billing details (if applicable):</strong> The charge date and amount so we can locate your Stripe receipt quickly.</li>
+        </ul>
+        <p>Please do not send passwords, full Social Security numbers, bank account numbers, or payment card numbers by email.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2.</span> Common Questions</h2>
+
+        <div class="faq-item">
+          <p class="faq-q">How do I cancel or update my Founder Pro subscription?</p>
+          <p>Sign in to <a href="https://krownpay.vercel.app">KrownPay</a> and click <strong>Manage Billing</strong> in the top bar to open Stripe&rsquo;s secure billing portal, where you can update your payment method, view receipts, or cancel future renewals.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">I upgraded, but my dashboard still shows Free Starter.</p>
+          <p>Wait a few seconds for the Stripe confirmation to finish syncing, then refresh your browser. If it still does not update, email <a href="mailto:crown@kottonique.beauty">crown@kottonique.beauty</a> with your account email and checkout date.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">How do refunds work?</p>
+          <p>Founder Pro subscriptions ($15.00/month or $144.00/year) are generally non-refundable once charged, though we gladly review duplicate charges, verified unauthorized charges, or post-cancellation billing errors reported within <strong>7 days</strong>. See our full <a href="/refunds.html">Refund &amp; Cancellation Policy</a>.</p>
+        </div>
+
+        <div class="faq-item">
+          <p class="faq-q">How do I request deletion of my account and data?</p>
+          <p>Email <a href="mailto:crown@kottonique.beauty">crown@kottonique.beauty</a> from the email address linked to your account to request permanent deletion or correction of your stored records.</p>
+        </div>
+      </section>
+
+      <div class="callout"><strong>Reminder:</strong> KrownPay is organizational tracking software only and does not provide tax, accounting, or legal advice. Always verify 1099-NEC filings and W-9 requirements with a qualified tax professional.</div>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div>&copy; 2026 KrownPay &middot; Operated by Ashli Gonzales</div>
+    <div class="footer-links">
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+      <a href="/refunds.html">Refunds</a>
+      <a href="/support.html">Support</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById("copy-btn");
+      var email = "crown@kottonique.beauty";
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            btn.textContent = "Copied!";
+            setTimeout(function () { btn.textContent = "Copy Email"; }, 2000);
+          }).catch(fallbackCopy);
+        } else {
+          fallbackCopy();
+        }
+      });
+      function fallbackCopy() {
+        var temp = document.createElement("textarea");
+        temp.value = email;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "absolute";
+        temp.style.left = "-9999px";
+        document.body.appendChild(temp);
+        temp.select();
+        try {
+          document.execCommand("copy");
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = "Copy Email"; }, 2000);
+        } catch (e) {
+          btn.textContent = "Select & Copy Above";
+        }
+        document.body.removeChild(temp);
+      }
+    })();
+  </script>
+</body>
+</html>

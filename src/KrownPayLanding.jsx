@@ -551,7 +551,7 @@ export default function KrownPayLanding({ onGetStarted, onSignIn, onSelectPlan }
               <a href="/terms.html" className="text-platinum-muted hover:text-champagne transition-colors">Terms of Service</a>
               <a href="/privacy.html" className="text-platinum-muted hover:text-champagne transition-colors">Privacy Policy</a>
               <a href="/refunds.html" className="text-platinum-muted hover:text-champagne transition-colors">Refund Policy</a>
-              <a href="mailto:crown@kottonique.beauty" className="text-champagne hover:underline transition-colors">Support</a>
+              <a href="/support.html" className="text-champagne hover:underline transition-colors">Support</a>
             </nav>
             <p className="text-[11px] text-platinum-muted max-w-md sm:text-right">
               © 2026 KrownPay. Organizational tracking software only—not legal, CPA, or tax-filing advice.
